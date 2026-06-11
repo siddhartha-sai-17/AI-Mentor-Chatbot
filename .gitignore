@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tar.gz
+*.zip
+tinyllama-coding-model/
+geompreds_wheels/
+tri_src/
+geompreds-1.0.2/
+tri-0.3/
+expanded_dataset.jsonl
